@@ -6,9 +6,9 @@ import pytest
 
 from docmind.config import Settings
 from docmind.domain.errors import (
+    DocumentNotFoundError,
     DuplicateDocumentError,
     InvalidDocumentError,
-    DocumentNotFoundError,
 )
 from docmind.services.document_service import DocumentService
 from docmind.storage import JsonDocumentRepository
