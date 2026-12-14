@@ -3,8 +3,7 @@ from pathlib import Path
 
 import pytest
 
-from docmind.storage import JsonDocumentRepository
-from docmind.storage.base import DocumentRepository
+from docmind.storage import DocumentRepository, JsonDocumentRepository
 from tests.conftest import DocumentFactory
 
 
